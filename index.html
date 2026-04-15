@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>BLR Metro Live Map</title>
+  <link rel="stylesheet" href="https://unpkg.com/leaflet/dist/leaflet.css"/>
+  <style>
+    #map { height: 100vh; }
+  </style>
+</head>
+<body>
+
+
+<div id="map"></div>
+<input type="range" min="0" max="23" value="8" id="slider"/>
+<button id="playBtn" style="
+  position:absolute;
+  top:120px;
+  left:50%;
+  transform:translateX(-50%);
+  z-index:1000;
+">
+   Play
+</button>
+
+<script src="https://unpkg.com/leaflet/dist/leaflet.js"></script>
+<script src="script.js"></script>
+
+
+</body>
+</html>
